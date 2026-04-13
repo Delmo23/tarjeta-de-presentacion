@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── NAV ─────────────────────────────────────────── */
+nav {
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-inner {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.nav-logo {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  text-decoration: none;
+  letter-spacing: -0.3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 4px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  color: #64748b;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.nav-links a.active {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+/* ── LAYOUT ──────────────────────────────────────── */
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* ── CARD ────────────────────────────────────────── */
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 48px 40px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04), 0 20px 60px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* ── AVATAR ──────────────────────────────────────── */
+.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  overflow: hidden;
+  border: 3px solid #ea580c;
+  flex-shrink: 0;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── TIPOGRAFÍA ──────────────────────────────────── */
+.name {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.role {
+  font-size: 15px;
+  color: #ea580c;
+  font-weight: 600;
+  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.company {
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.divider {
+  width: 40px;
+  height: 3px;
+  background: #ea580c;
+  border-radius: 2px;
+  margin: 24px auto;
+}
+
+.bio {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.65;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+/* ── CONTACTOS ───────────────────────────────────── */
+.contacts {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  background: #f8fafc;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #1e293b;
+  font-size: 14px;
+  transition: background 0.15s, transform 0.15s;
+  border: 1px solid #e2e8f0;
+}
+
+.contact-item:hover {
+  background: #fff7ed;
+  border-color: #fed7aa;
+  transform: translateY(-1px);
+}
+
+.contact-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #ea580c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: #ffffff;
+}
+
+.contact-text {
+  text-align: left;
+}
+
+.contact-label {
+  font-size: 11px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 2px;
+}
+
+.contact-value {
+  font-size: 14px;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+/* ── SERVICIOS ───────────────────────────────────── */
+.services {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.service-item {
+  padding: 18px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.service-item:hover {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.service-item h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.service-item p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* ── FOOTER ──────────────────────────────────────── */
+footer {
+  text-align: center;
+  padding: 20px 24px;
+  font-size: 12px;
+  color: #94a3b8;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffff;
+  animation: fadeIn 0.4s ease 0.6s both;
+}
+
+/* ── ANIMACIONES ─────────────────────────────────── */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes growWidth {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 40px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Nav */
+nav {
+  animation: slideDown 0.4s ease both;
+}
+
+/* Card */
+.card {
+  animation: fadeUp 0.5s ease both;
+}
+
+/* Inicio */
+.anim-avatar {
+  animation: scaleIn 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) 0.15s both;
+}
+
+.anim-name {
+  animation: fadeUp 0.4s ease 0.25s both;
+}
+
+.anim-role {
+  animation: fadeUp 0.4s ease 0.32s both;
+}
+
+.anim-company {
+  animation: fadeUp 0.4s ease 0.38s both;
+}
+
+.anim-divider {
+  animation: growWidth 0.4s ease 0.45s both;
+}
+
+.anim-bio {
+  animation: fadeUp 0.4s ease 0.5s both;
+}
+
+.anim-footer {
+  animation: fadeIn 0.4s ease 0.65s both;
+}
+
+/* Listas con stagger via --i */
+.anim-item {
+  animation: fadeUp 0.4s ease both;
+  animation-delay: calc(0.35s + var(--i, 0) * 0.1s);
+}
